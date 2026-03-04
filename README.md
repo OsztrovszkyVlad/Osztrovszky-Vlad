@@ -1,4 +1,4 @@
-# [cite_start]👋 Hello, I'm Vlad Florin Osztrovszky [cite: 1, 49]
+# 👋 Hello, I'm Vlad Florin Osztrovszky [cite: 1, 49]
 
 ### 🚀 Co-Founder & AI Lead | CS Student @ TUCN | [cite_start]2x PoliHack Winner 🏆 [cite: 24, 30, 33, 44, 66]
 
